@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Commute Carbon Calculator | Smaller Footprint Co · Good Steps</title>
-<meta name="description" content="Estimate the yearly CO₂ from how you travel: commute, local trips, trains and flights. Built with Indian emission factors by Smaller Footprint Co.">
+<title>Commute and Orders Carbon Calculator | Smaller Footprint Co. · Good Steps</title>
+<meta name="description" content="Estimate the yearly CO₂ from your daily commute and your online orders. Built with Indian emission factors by Smaller Footprint Co.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAwFBMVEUjWWZOqapuy6jn8/QxnK4MsGGf1Nd7fX0LamokksJ2k5kSwmlhp5JZxZMAPlAAfBKv5+gQu2Y/f799vLyoqauRqrAAPz9EY22Iy7V69PTK7epaeYV1rsSUy8hao8NFcXlvscp69noA//+T0LQAAP8LfrZ097mDuM6q9KoVFX9sea9xsXFapO6NudEA/wBLeIKmsOM9X2gzmZk8woN/f/9Bunx/ycb//wAHAQABtVoPg7cBRFURnZL8/v4So5ZVqqq1oz1fAAAAQHRSTlP55awm+QNeAgL+Uf+gz/0CF/4EBAlZBKKSAlWiZJbc3bECAW4B/QSfAwIFBANdAdsWowX/AvOqAQD+/v7+Cv4DNqi0xQAAA9JJREFUeNrtl9l2m0gQhrtpBEiALGwplqXRYstbnDjJTDIzBajg/d8q1c3WoG4ry81czH98pHME/VF7YfYFNQHpRn32NVOf+p13zSUmuMsbbfd7z3Bc/iQ8h2s6gN8C3EzT2N2+Isx0Ct4ArBzuFsWxqHUsHLhoANgDZA+Zy73qobVKEBteHI/014oAIwtAmfGEHSGAFdfP/gggy7Yt4ZbOH492wJ0ZkD3he0WYy/PF8actyNwNnaWUAhqe3wHuQVgA2VZQ9KBEp3gL4MPCBsj26Nsc6ADvYT2oAy0VAm5KiAobIKhCQAD+YAY8wUeKgNGDY7FscrxmyM0WZBzvEb1/qARPjSBA0MZgawG4VS0gNcGJBa4HV3WhM9iPLYAZZfFKPmgVu7oRhQLMmzoAzwIYV09BuhM3bt8C3lbqPQNrGloz6atHKLokgM/uYX8OABj0Ca5oPQB2V67ccwCytylJNQ0i6rH6gmAUqafxOQA8g+AqfBLDGwPmsNgx8C/NmewBaCoqJ4oqh3UEfeolJltObM2Ajx3Ab/qyoEYNul+vGdHEv4IbAZfaaPwASxUFl4oQO8AXJr+p6Pfu2y6QDx75UAwGpiwkKVGCtyXEg9ZY5KrozXYKI18K+Ks/+FmbafT23B3Xcl1pway/HjYbAT2rNADAi7xl9jr5o5E3w9npkvHBBgDT7cFFo9HF6GoUGNZWB/ADEPhy2clw9yNaARQEOLmKS0fTQaDcUz3d1QDVs9HnRe86NUCcJqlSmCRh+DWm1Ts0gtVFjRHL86irsUpx2lcYezBCLaLzNatmo9jlpN3QhyEgTRMH21YkexeyFwjkMXl+ysTAx1MAGSHaYJUwkQAfVmyaKw19MADSJG7nWQWg/berz0sT/HOANFnSeNAAPkZ5K469ZBoBabjybzuADMC0BbAIXvAcII3xE3YW4C7XxBZ6vZtdSEOPxkMLmDEdMFUErKoMLRakMXzqAJM87xMiOQYk4wIiC4Dm+k0LWOdD7RZVGEbgWADkw2MD6IegMiL/HMlXRQKEFsBBvWBUAC0HGoKxCQVqllgAjqrnGpCbNM0nNL2QWwGjcwBGJVXCMvxVgGoLvBV//yKg7opHiwlh9bL9BoDKyVeDzlxL5wBUTPQKWK+T+OcB8nzTD7R5efImQLDTGlhoE7qkjkhOB5stiFM6vha9qfRM031oRGJ1gbH1KwzmGnkjlnEYJj0XgmaoivWf143WE9VG34b7RS6d1cFxokbOQU1fGuvX7GRXlWD4t8+wN9vFErzrFMzRch8+j3S1TgYMflP/A/4LgO+DUBaM26yBlwAAAABJRU5ErkJggg==">
 <style>
-:root{--dark:#10302A;--green:#1F7A5E;--mint:#9FD8C2;--amber:#F2A541;--paper:#F5F2EA;--card:#FFFFFF;--ink:#14241F;--soft:#3D4A45;--line:#D9D3C3;--radius:14px;
+:root{--dark:#014455;--green:#0D7A71;--blue:#1084B7;--brand-green:#01B55A;--mint:#7FD9CF;--amber:#3DDC84;--paper:#F2F7F8;--card:#FFFFFF;--ink:#0F2E38;--soft:#3E5560;--line:#D5E1E4;--radius:14px;
   --font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font);font-size:16px;line-height:1.5;color:var(--ink);background:var(--paper)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 a{color:var(--green)}
-.site-header{background:var(--dark);color:var(--paper)}
-.brand-row{display:flex;align-items:center;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--paper);text-decoration:none}
-.brand-text{display:flex;flex-direction:column;line-height:1.1}
-.brand-text span{font-size:13px;color:var(--mint);letter-spacing:.06em;text-transform:uppercase}
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.brand-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center}
+.brand img{display:block;height:48px;width:auto}
+.top-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.top-links a{color:var(--dark);font-weight:600;text-decoration:none;font-size:15px}
+.top-links a:hover{text-decoration:underline}
+.top-links .pill{background:var(--dark);color:#fff;padding:8px 14px;border-radius:999px}
+.top-links .pill:hover{background:var(--blue);text-decoration:none}
 .intro{padding:36px 0 12px}
 .eyebrow{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
 h1{margin:0 0 10px;font-size:clamp(28px,4vw,40px);line-height:1.15}
@@ -42,22 +47,24 @@ input:focus,select:focus,button:focus-visible{outline:3px solid var(--amber);out
 .results .eyebrow{color:var(--mint)}
 .total{margin:0;font-size:clamp(40px,6vw,56px);font-weight:800;line-height:1;color:var(--amber)}
 .total .unit{display:block;font-size:16px;font-weight:600;color:var(--paper);margin-top:6px}
-.sub{margin:8px 0 16px;color:#C9DDD5}
+.sub{margin:8px 0 16px;color:#BCD3DA}
 .bars{display:grid;gap:8px;margin-bottom:16px}
 .bar{display:grid;grid-template-columns:96px 1fr auto;gap:8px;align-items:center;font-size:14px}
-.bar-track{height:10px;background:#1A4339;border-radius:6px;overflow:hidden}
+.bar-track{height:10px;background:#0B5A6E;border-radius:6px;overflow:hidden}
 .bar-fill{display:block;height:100%;background:var(--mint);border-radius:6px}
-.bar-flights{background:var(--amber)}
-.bar-val{color:#C9DDD5;white-space:nowrap}
+.bar-orders{background:var(--amber)}
+.note{margin:14px 0 0;padding:10px 12px;background:#E6F4F1;border-radius:10px;font-size:14px;color:var(--soft)}
+.method h3{margin:22px 0 6px;font-size:17px}
+.bar-val{color:#BCD3DA;white-space:nowrap}
 .equiv p,.swaps h2{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--paper)}
-.equiv ul{margin:0 0 16px;padding-left:18px;color:#C9DDD5}
+.equiv ul{margin:0 0 16px;padding-left:18px;color:#BCD3DA}
 .swaps ol{margin:0 0 16px;padding-left:20px}
 .swaps li{margin-bottom:10px;color:var(--paper)}
 .swaps li span{display:block}
 .swaps .save{color:var(--amber);font-weight:700}
-.swaps .effort{font-size:13px;color:#C9DDD5}
-.muted{color:#C9DDD5}
-.disclaimer{font-size:13px;color:#C9DDD5;border-top:1px solid #2C5A4E;padding-top:12px;margin:0 0 12px}
+.swaps .effort{font-size:13px;color:#BCD3DA}
+.muted{color:#BCD3DA}
+.disclaimer{font-size:13px;color:#BCD3DA;border-top:1px solid #1C6378;padding-top:12px;margin:0 0 12px}
 .btn{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 16px;background:var(--amber);color:var(--ink);cursor:pointer}
 .method h2{margin-top:0}
 .table-wrap{overflow-x:auto}
@@ -66,32 +73,45 @@ th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px soli
 th{background:var(--paper)}
 td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .small{font-size:13px;color:var(--soft)}
-.site-footer{background:var(--dark);color:#C9DDD5;padding:18px 0;margin-top:20px;font-size:14px}
-.site-footer .small{color:#C9DDD5}
+.site-footer{background:var(--dark);color:#BCD3DA;padding:18px 0;margin-top:20px;font-size:14px}
+.site-footer .small{color:#BCD3DA}
 @media print{.site-header,.inputs .link-btn,.remove,#print,.method{display:none}body{background:#fff}.layout{display:block}.results{position:static;color:#000;background:#fff;border:1px solid #999}.results *{color:#000!important}}
 @media (prefers-reduced-motion:no-preference){.bar-fill{transition:width .3s ease}}
 .grid-2 + label{margin-top:12px}
 table{min-width:760px}
+
+.step{background:var(--blue)}
+.cta{display:grid;grid-template-columns:1fr;gap:16px;align-items:center;background:linear-gradient(135deg,#E6F4F1,#E3F0F7);border-color:#CFE4E6}
+.cta h2{margin:0 0 6px;font-size:22px;color:var(--dark)}
+.cta p{margin:0;color:var(--soft)}
+.cta-links{display:flex;flex-wrap:wrap;gap:10px}
+.cta-links .btn{text-decoration:none;background:var(--dark);color:#fff}
+.cta-links .btn-outline{background:transparent;color:var(--dark);border:2px solid var(--dark)}
+@media (min-width:900px){.cta{grid-template-columns:1.4fr 1fr}.cta-links{justify-content:flex-end}}
+.site-footer a{color:#fff}
+@media (max-width:520px){.brand img{height:40px}.top-links{gap:12px}.top-links a{font-size:14px}}
+@media print{.cta{display:none}}
 
 </style>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap brand-row">
-    <a class="brand" href="./" aria-label="Smaller Footprint Co home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="16" fill="#1F7A5E"/><path d="M11 21c0-5 3-9 10-11-1 6-4 10-10 11z" fill="#F5F2EA"/><circle cx="11" cy="22" r="1.6" fill="#F2A541"/></svg>
-      </span>
-      <span class="brand-text"><strong>Smaller Footprint Co</strong><span>Good Steps</span></span>
+    <a class="brand" href="https://smallerfootprint.co/" target="_blank" rel="noopener">
+      <img src="data:image/png;base64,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" alt="Smaller Footprint Co." width="202" height="48">
     </a>
+    <nav class="top-links" aria-label="Smaller Footprint Co. websites">
+      <a href="https://smallerfootprint.co/" target="_blank" rel="noopener">smallerfootprint.co</a>
+      <a class="pill" href="https://goodsteps.smallerfootprint.co/courses" target="_blank" rel="noopener">Good Steps courses</a>
+    </nav>
   </div>
 </header>
 
 <main class="wrap">
   <section class="intro">
-    <p class="eyebrow">Commute carbon calculator</p>
-    <h1>How much CO₂ does the way you travel create?</h1>
-    <p class="lede">Answer a few questions about your commute, local trips and long journeys. Your estimate updates as you type. Nothing you enter leaves your browser.</p>
+    <p class="eyebrow">Commute and orders carbon calculator</p>
+    <h1>What does your daily routine add up to?</h1>
+    <p class="lede">Tell us how you get to work and how often you order online. Your estimate updates as you type. Nothing you enter leaves your browser.</p>
   </section>
 
   <div class="layout">
@@ -112,32 +132,23 @@ table{min-width:760px}
       </fieldset>
 
       <fieldset class="card">
-        <legend><span class="step">2</span> Other local travel</legend>
-        <p class="hint">Errands, weekends, school runs. Kilometres per week.</p>
-        <div id="local"></div>
-        <button type="button" class="link-btn" id="add-local">+ Add another</button>
-      </fieldset>
-
-      <fieldset class="card">
-        <legend><span class="step">3</span> Long journeys this year</legend>
+        <legend><span class="step">2</span> Your online orders</legend>
+        <p class="hint">Counts the delivery trip to your door only, not packaging or the product itself.</p>
         <div class="grid-2">
-          <label>One-way domestic flights
-            <input type="number" id="flights" min="0" step="1" value="0" inputmode="numeric">
+          <label>Food deliveries per week
+            <input type="number" id="food" min="0" max="100" step="1" value="2" inputmode="numeric">
           </label>
-          <label>Typical flight distance (km)
-            <input type="number" id="flightKm" min="0" step="10" value="1150" inputmode="numeric" list="routes">
-            <datalist id="routes">
-              <option value="1150">Delhi – Mumbai (approx.)</option>
-              <option value="1740">Delhi – Bengaluru (approx.)</option>
-              <option value="845">Mumbai – Bengaluru (approx.)</option>
-              <option value="1305">Delhi – Kolkata (approx.)</option>
-              <option value="290">Bengaluru – Chennai (approx.)</option>
-            </datalist>
+          <label>10-minute grocery orders per week
+            <input type="number" id="qcom" min="0" max="100" step="1" value="3" inputmode="numeric">
+          </label>
+          <label>Online shopping parcels per week
+            <input type="number" id="parcels" min="0" max="100" step="1" value="1" inputmode="numeric">
+          </label>
+          <label>Returns per month
+            <input type="number" id="returns" min="0" max="100" step="1" value="1" inputmode="numeric">
           </label>
         </div>
-        <label>Train travel per year (km)
-          <input type="number" id="trainKm" min="0" step="50" value="0" inputmode="numeric">
-        </label>
+        <p class="note" id="pickup-note"></p>
       </fieldset>
     </form>
 
@@ -152,16 +163,16 @@ table{min-width:760px}
         <p>That’s about the same as:</p>
         <ul>
           <li><strong id="eq-car">0</strong> km driven alone in an average car</li>
-          <li><strong id="eq-flight">0</strong> one-way Delhi–Mumbai flights</li>
+          <li><strong id="eq-orders">0</strong> of it from your orders</li>
         </ul>
       </div>
 
       <div class="swaps">
         <h2>Easy swaps for you</h2>
-        <ol id="swaps"><li class="muted">Add your commute to see suggestions.</li></ol>
+        <ol id="swaps"><li class="muted">Add your commute or orders to see suggestions.</li></ol>
       </div>
 
-      <p class="disclaimer"><strong>Estimates only.</strong> These figures use average emission factors for each mode, mostly from Indian studies. Your real emissions depend on your vehicle, its age and fuel, traffic, occupancy and route. Use this for awareness and comparison, not for official reporting or offsetting.</p>
+      <p class="disclaimer"><strong>Estimates only.</strong> These figures use average emission factors for each mode, mostly from Indian studies. Your real emissions depend on your vehicle, its age and fuel, traffic, occupancy and route. Delivery figures assume a petrol two-wheeler rider and typical distances; electric fleets and batched orders emit less. Use this for awareness and comparison, not for official reporting or offsetting.</p>
       <button type="button" class="btn" id="print">Save or print my result</button>
     </aside>
   </div>
@@ -173,13 +184,29 @@ table{min-width:760px}
       <thead><tr><th scope="col">Mode</th><th scope="col">g CO₂ per km</th><th scope="col">Basis</th><th scope="col">How it was derived</th><th scope="col">Source</th></tr></thead>
       <tbody id="factor-rows"></tbody>
     </table></div>
-    <p class="small">Factor set version <span id="version"></span>. Flight factor includes radiative forcing (the extra warming effect of emissions at altitude). Without it, the domestic-flight figure is roughly 40% lower.</p>
+    <h3>Online orders</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Order type</th><th scope="col">g CO₂ per order</th><th scope="col">How it was derived</th><th scope="col">Source</th></tr></thead>
+      <tbody id="delivery-rows"></tbody>
+    </table></div>
+    <p class="small">Factor set version <span id="version"></span>. Order figures cover the last-mile delivery trip only. They are averages: a rider carrying several orders, or riding an electric scooter, emits less per order.</p>
+  </section>
+  <section class="cta card">
+    <div>
+      <p class="eyebrow">Keep going with Good Steps</p>
+      <h2>Small changes, explained simply</h2>
+      <p>Good Steps is the learning initiative of Smaller Footprint Co. Short, practical courses on everyday sustainability, from how you travel to what you buy.</p>
+    </div>
+    <div class="cta-links">
+      <a class="btn" href="https://goodsteps.smallerfootprint.co/courses" target="_blank" rel="noopener">Explore Good Steps courses</a>
+      <a class="btn btn-outline" href="https://smallerfootprint.co/" target="_blank" rel="noopener">Visit smallerfootprint.co</a>
+    </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>© <span id="year"></span> Smaller Footprint Co. Good Steps is a knowledge initiative of Smaller Footprint Co.</p>
+    <p>© <span id="year"></span> <a href="https://smallerfootprint.co/" target="_blank" rel="noopener">Smaller Footprint Co.</a> <a href="https://goodsteps.smallerfootprint.co/courses" target="_blank" rel="noopener">Good Steps</a> is a knowledge initiative of Smaller Footprint Co.</p>
     <p class="small">This calculator gives average-based estimates for awareness only. It is not a certified carbon assessment.</p>
   </div>
 </footer>
@@ -195,7 +222,7 @@ table{min-width:760px}
 
 <script>
 /*
- * Emission factors for the Smaller Footprint commute calculator.
+ * Emission factors for the Smaller Footprint commute and orders calculator.
  * Units: grams of CO2 (or CO2e where stated) per km.
  *   basis "passenger": already per passenger-km (average occupancy built in).
  *   basis "vehicle":   per vehicle-km; the calculator divides by the number of people sharing.
@@ -209,8 +236,9 @@ table{min-width:760px}
     cea: { name: 'Central Electricity Authority, CO2 Baseline Database v20.0', url: 'https://cea.nic.in/cdm-co2-baseline-database/?lang=en' },
     lbnl: { name: 'Saxena, Gopal & Phadke (LBNL), Applied Energy 115 (2014): EV electricity use in India', url: 'https://ideas.repec.org/a/eee/appene/v115y2014icp582-590.html' },
     icct: { name: 'ICCT 2025 global automaker rating: average BEV energy use 131 Wh/km', url: 'https://restofworld.org/2026/indian-evs-beat-tesla-byd-icct-efficiency-ranking/' },
-    desnz: { name: 'UK DESNZ Greenhouse gas conversion factors (domestic flight, with radiative forcing)', url: 'https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting' },
-    orr: { name: 'UK Office of Rail and Road, Rail environment 2024-25 (31 g CO2e per passenger-km)', url: 'https://dataportal.orr.gov.uk/statistics/infrastructure-and-emissions/rail-emissions' }
+    standearth: { name: 'Stand.earth Research Group for Clean Mobility Collective (2022): India last-mile emissions 285 g CO2 per delivery', url: 'https://www.deccanherald.com/national/last-mile-emissions-per-delivery-higher-in-india-than-global-average-1126454.html' },
+    blinkit: { name: 'Blinkit CEO on average rider trip (under 2 km), reported by CNN', url: 'https://www.yahoo.com/news/articles/india-door-deliveries-come-under-030006045.html' },
+    zomatoFee: { name: 'Zomato distance-based restaurant fee from 4 km (Outlook Business)', url: 'https://www.outlookbusiness.com/corporate/zomato-tweaks-delivery-fee-model-for-restaurants-to-boost-order-level-profitability' }
   };
 
   var MODES = [
@@ -224,13 +252,24 @@ table{min-width:760px}
     { id: 'ecar', label: 'Electric car', g: 95.2, basis: 'vehicle', share: true, src: 'icct', note: '131 Wh/km (ICCT 2025 average) × 0.727 kg/kWh (CEA). Excludes charging losses and battery manufacturing.' },
     { id: 'cab', label: 'App cab / taxi', g: 114.4, basis: 'vehicle', share: true, src: 'teri', note: 'TERI 98.58 g per passenger-km × 1.16 occupancy. Excludes empty km driven to reach you.' },
     { id: 'car', label: 'Car (petrol / diesel / CNG)', g: 140.4, basis: 'vehicle', share: true, src: 'teri', note: 'TERI 87.73 g per passenger-km × 1.6 occupancy.' },
-    { id: 'train', label: 'Long-distance train', g: 31, basis: 'passenger', share: false, src: 'orr', note: 'Proxy: UK national rail average. No official Indian per-passenger-km figure is published; Indian Railways is 99.6% electrified, so treat this as indicative.' },
-    { id: 'flight', label: 'Domestic flight', g: 229.3, basis: 'passenger', share: false, src: 'desnz', note: 'DESNZ 2026 conversion factors: domestic flight, average passenger, with radiative forcing and 8% distance uplift.' }
+  ];
+
+  /*
+   * Online orders: grams of CO2 per order, for the last-mile delivery leg only
+   * (not warehousing, packaging, or the product itself).
+   * Rider trips assume a petrol two-wheeler (TERI 41.3 g/km) riding there and back.
+   */
+  var TWO_WHEELER_G_PER_KM = 41.3;
+  var DELIVERY = [
+    { id: 'food', label: 'Food delivery', oneWayKm: 4, g: 4 * 2 * TWO_WHEELER_G_PER_KM, src: 'zomatoFee', note: 'Assumed 4 km each way on a petrol two-wheeler (Zomato starts distance fees at 4 km; no official average is published), round trip × 41.3 g/km (TERI).' },
+    { id: 'qcom', label: '10-minute grocery (quick commerce)', oneWayKm: 2, g: 2 * 2 * TWO_WHEELER_G_PER_KM, src: 'blinkit', note: 'About 2 km each way from the dark store (Blinkit: average trip under 2 km), round trip × 41.3 g/km (TERI).' },
+    { id: 'parcel', label: 'E-commerce parcel', g: 285, src: 'standearth', note: 'India average last-mile emissions per parcel delivery, Stand.earth (2022).' },
+    { id: 'return', label: 'Return pickup', g: 285, src: 'standearth', note: 'Assumed to need one extra pickup trip, same as a parcel delivery.' }
   ];
 
   var COMMUTE_MODES = ['walk', 'metro', 'bus', 'eauto', 'auto', 'e2w', 'twowheeler', 'ecar', 'cab', 'car'];
 
-  var data = { GRID_KG_PER_KWH: GRID_KG_PER_KWH, SOURCES: SOURCES, MODES: MODES, COMMUTE_MODES: COMMUTE_MODES, VERSION: '2026-12' };
+  var data = { GRID_KG_PER_KWH: GRID_KG_PER_KWH, SOURCES: SOURCES, MODES: MODES, COMMUTE_MODES: COMMUTE_MODES, DELIVERY: DELIVERY, VERSION: '2026-12' };
   if (typeof module !== 'undefined' && module.exports) module.exports = data; else root.SF_FACTORS = data;
 })(this);
 
@@ -243,6 +282,10 @@ table{min-width:760px}
   function mode(id) {
     for (var i = 0; i < F.MODES.length; i++) if (F.MODES[i].id === id) return F.MODES[i];
     throw new Error('Unknown mode: ' + id);
+  }
+  function delivery(id) {
+    for (var i = 0; i < F.DELIVERY.length; i++) if (F.DELIVERY[i].id === id) return F.DELIVERY[i];
+    throw new Error('Unknown delivery type: ' + id);
   }
   function num(v, min, max) { v = Number(v); if (!isFinite(v) || v < 0) v = 0; if (min != null && v < min) v = min; if (max != null && v > max) v = max; return v; }
 
@@ -259,21 +302,32 @@ table{min-width:760px}
     return km * num(daysPerWeek, 0, 7) * num(weeksPerYear, 0, 52) * gramsPerPersonKm(leg.mode, leg.people) / 1000;
   }
 
+  // kg CO2 per year from online orders (last-mile delivery only)
+  function ordersKg(o) {
+    o = o || {};
+    var parts = {
+      food: num(o.foodPerWeek, 0, 100) * 52 * delivery('food').g / 1000,
+      qcom: num(o.qcomPerWeek, 0, 100) * 52 * delivery('qcom').g / 1000,
+      parcel: num(o.parcelsPerWeek, 0, 100) * 52 * delivery('parcel').g / 1000,
+      returns: num(o.returnsPerMonth, 0, 100) * 12 * delivery('return').g / 1000
+    };
+    parts.total = parts.food + parts.qcom + parts.parcel + parts.returns;
+    return parts;
+  }
+
   function calculate(input) {
     var days = num(input.daysPerWeek, 0, 7), weeks = num(input.weeksPerYear, 0, 52);
-    var parts = { commute: 0, local: 0, train: 0, flights: 0 };
     var legs = (input.commute || []).filter(function (l) { return l && l.mode && num(l.oneWayKm) > 0; });
-    legs.forEach(function (l) { parts.commute += commuteLegKg(l, days, weeks); });
-    (input.local || []).forEach(function (r) { if (r && r.mode && num(r.kmPerWeek) > 0) parts.local += num(r.kmPerWeek, 0, 5000) * 52 * gramsPerPersonKm(r.mode, r.people) / 1000; });
-    parts.train = num(input.trainKmPerYear, 0, 200000) * mode('train').g / 1000;
-    parts.flights = num(input.flightsPerYear, 0, 500) * num(input.kmPerFlight, 0, 20000) * mode('flight').g / 1000;
-    var total = parts.commute + parts.local + parts.train + parts.flights;
-    return { parts: parts, total: total, perDay: total / 365, legs: legs, days: days, weeks: weeks };
+    var commute = 0;
+    legs.forEach(function (l) { commute += commuteLegKg(l, days, weeks); });
+    var orders = ordersKg(input.orders);
+    var total = commute + orders.total;
+    return { parts: { commute: commute, orders: orders.total }, orders: orders, total: total, perDay: total / 365, legs: legs, days: days, weeks: weeks };
   }
 
   // Practical swaps, each with an estimated yearly saving in kg
   function suggestions(input, result) {
-    var out = [], days = result.days, weeks = result.weeks;
+    var out = [], days = result.days, weeks = result.weeks, o = input.orders || {};
     result.legs.forEach(function (l) {
       var current = gramsPerPersonKm(l.mode, l.people), km = num(l.oneWayKm) * 2;
       var m = mode(l.mode);
@@ -292,21 +346,31 @@ table{min-width:760px}
       var perDay = result.parts.commute / Math.max(1, days * weeks);
       out.push({ id: 'wfh', title: 'Work from home one extra day a week, if your role allows', kg: perDay * weeks, effort: 'Depends' });
     }
-    if (num(input.flightsPerYear) > 0 && num(input.kmPerFlight) > 0 && num(input.kmPerFlight) <= 800) {
-      out.push({ id: 'rail', title: 'Swap one of these short flights for a train', kg: num(input.kmPerFlight) * (mode('flight').g - mode('train').g) / 1000, effort: 'Medium' });
+    var q = num(o.qcomPerWeek, 0, 100);
+    if (q >= 2) {
+      var fewer = Math.floor(q / 2);
+      out.push({ id: 'batch', title: 'Club small grocery top-ups: ' + fewer + ' fewer 10-minute order' + (fewer > 1 ? 's' : '') + ' a week', kg: fewer * 52 * delivery('qcom').g / 1000, effort: 'Low' });
+    }
+    var p = num(o.parcelsPerWeek, 0, 100);
+    if (p >= 2) {
+      out.push({ id: 'bundle', title: 'Bundle parcels into one delivery day a week where the app allows', kg: (p - 1) * 52 * delivery('parcel').g / 1000, effort: 'Low' });
+    }
+    var r = num(o.returnsPerMonth, 0, 100);
+    if (r >= 1) {
+      out.push({ id: 'returns', title: 'Check size charts and reviews to avoid one return a month', kg: 12 * delivery('return').g / 1000, effort: 'Low' });
     }
     return out.filter(function (s) { return s.kg >= 1; }).sort(function (a, b) { return b.kg - a.kg; }).slice(0, 4);
   }
 
   // Everyday equivalents for a number of kg
   function equivalents(kg) {
-    return {
-      soloCarKm: kg * 1000 / mode('car').g,
-      delhiMumbaiFlights: kg / (1150 * mode('flight').g / 1000)
-    };
+    return { soloCarKm: kg * 1000 / mode('car').g };
   }
 
-  var api = { mode: mode, gramsPerPersonKm: gramsPerPersonKm, commuteLegKg: commuteLegKg, calculate: calculate, suggestions: suggestions, equivalents: equivalents };
+  // kg for driving yourself to a shop and back, solo car
+  function selfPickupKg(oneWayKm) { return num(oneWayKm) * 2 * mode('car').g / 1000; }
+
+  var api = { mode: mode, delivery: delivery, gramsPerPersonKm: gramsPerPersonKm, commuteLegKg: commuteLegKg, ordersKg: ordersKg, calculate: calculate, suggestions: suggestions, equivalents: equivalents, selfPickupKg: selfPickupKg };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.SF_CALC = api;
 })(this);
 
@@ -316,7 +380,7 @@ table{min-width:760px}
   var F = window.SF_FACTORS, C = window.SF_CALC;
   var $ = function (id) { return document.getElementById(id); };
   var fmt = function (n, d) { return Number(n).toLocaleString('en-IN', { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 }); };
-  var STORE = 'sf-commute-calc-v1';
+  var STORE = 'sf-commute-orders-v2';
 
   function addRow(container, opts) {
     var node = $('row-tpl').content.firstElementChild.cloneNode(true);
@@ -347,28 +411,29 @@ table{min-width:760px}
   function readInput() {
     return {
       commute: readRows($('legs'), 'oneWayKm'), daysPerWeek: $('days').value, weeksPerYear: $('weeks').value,
-      local: readRows($('local'), 'kmPerWeek'), flightsPerYear: $('flights').value, kmPerFlight: $('flightKm').value, trainKmPerYear: $('trainKm').value
+      orders: { foodPerWeek: $('food').value, qcomPerWeek: $('qcom').value, parcelsPerWeek: $('parcels').value, returnsPerMonth: $('returns').value }
     };
   }
 
-  var LABELS = { commute: 'Commute', local: 'Local travel', train: 'Trains', flights: 'Flights' };
+  var LABELS = { commute: 'Commute', orders: 'Online orders' };
   function update() {
     var input = readInput(), r = C.calculate(input);
     $('total').textContent = fmt(Math.round(r.total));
     $('tonnes').textContent = fmt(r.total / 1000, 2);
     $('perday').textContent = fmt(r.perDay, 1);
-    var max = Math.max(1, r.parts.commute, r.parts.local, r.parts.train, r.parts.flights);
+    var max = Math.max(1, r.parts.commute, r.parts.orders);
     $('bars').innerHTML = Object.keys(LABELS).map(function (k) {
       var v = r.parts[k], pct = r.total ? Math.round(v / r.total * 100) : 0;
       return '<div class="bar"><span class="bar-label">' + LABELS[k] + '</span><span class="bar-track"><span class="bar-fill bar-' + k + '" style="width:' + (v / max * 100).toFixed(1) + '%"></span></span><span class="bar-val">' + fmt(Math.round(v)) + ' kg · ' + pct + '%</span></div>';
     }).join('');
     var eq = C.equivalents(r.total);
     $('eq-car').textContent = fmt(Math.round(eq.soloCarKm));
-    $('eq-flight').textContent = fmt(eq.delhiMumbaiFlights, 1);
+    $('eq-orders').textContent = fmt(Math.round(r.parts.orders)) + ' kg';
+    $('pickup-note').innerHTML = 'For comparison: one food delivery is about <strong>' + fmt(C.delivery('food').g / 1000, 2) + ' kg</strong>. Driving 4 km each way to fetch it yourself in a car is about <strong>' + fmt(C.selfPickupKg(4), 2) + ' kg</strong>. The bigger lever is how often small orders are placed, not delivery itself.';
     var s = C.suggestions(input, r);
     $('swaps').innerHTML = s.length ? s.map(function (x) {
       return '<li><span>' + x.title + '</span><span class="save">saves ~' + fmt(Math.round(x.kg)) + ' kg/yr</span><span class="effort">Effort: ' + x.effort + '</span></li>';
-    }).join('') : '<li class="muted">Add your commute to see suggestions.</li>';
+    }).join('') : '<li class="muted">Add your commute or orders to see suggestions.</li>';
     try { localStorage.setItem(STORE, JSON.stringify(input)); } catch (e) { /* storage unavailable: ignore */ }
   }
 
@@ -379,23 +444,25 @@ table{min-width:760px}
       var src = F.SOURCES[m.src];
       return '<tr><td>' + m.label + '</td><td class="num">' + m.g + '</td><td>' + (m.basis === 'vehicle' ? 'per vehicle-km' : 'per passenger-km') + '</td><td>' + m.note + '</td><td><a href="' + src.url + '" target="_blank" rel="noopener">' + src.name + '</a></td></tr>';
     }).join('');
+    $('delivery-rows').innerHTML = F.DELIVERY.map(function (d) {
+      var src = F.SOURCES[d.src];
+      return '<tr><td>' + d.label + '</td><td class="num">' + fmt(d.g) + '</td><td>' + d.note + '</td><td><a href="' + src.url + '" target="_blank" rel="noopener">' + src.name + '</a></td></tr>';
+    }).join('');
   }
 
   function init() {
     var saved = null;
     try { saved = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { saved = null; }
     var commuteOpts = { modes: F.COMMUTE_MODES, kmLabel: 'One-way km' };
-    var localOpts = { modes: F.COMMUTE_MODES, kmLabel: 'km per week' };
     if (saved && saved.commute && saved.commute.length) {
       saved.commute.forEach(function (l) { addRow($('legs'), Object.assign({}, commuteOpts, { mode: l.mode, km: l.oneWayKm, people: l.people })); });
-      (saved.local || []).forEach(function (l) { addRow($('local'), Object.assign({}, localOpts, { mode: l.mode, km: l.kmPerWeek, people: l.people })); });
-      ['days', 'weeks', 'flights', 'flightKm', 'trainKm'].forEach(function (id, i) { var key = ['daysPerWeek', 'weeksPerYear', 'flightsPerYear', 'kmPerFlight', 'trainKmPerYear'][i]; if (saved[key] != null && saved[key] !== '') $(id).value = saved[key]; });
+      ['days', 'weeks'].forEach(function (id, i) { var key = ['daysPerWeek', 'weeksPerYear'][i]; if (saved[key] != null && saved[key] !== '') $(id).value = saved[key]; });
+      var so = saved.orders || {};
+      [['food', 'foodPerWeek'], ['qcom', 'qcomPerWeek'], ['parcels', 'parcelsPerWeek'], ['returns', 'returnsPerMonth']].forEach(function (p) { if (so[p[1]] != null && so[p[1]] !== '') $(p[0]).value = so[p[1]]; });
     } else {
       addRow($('legs'), Object.assign({}, commuteOpts, { mode: 'car', km: 10 }));
-      addRow($('local'), Object.assign({}, localOpts, { mode: 'car', km: 20 }));
     }
     $('add-leg').addEventListener('click', function () { addRow($('legs'), Object.assign({}, commuteOpts, { mode: 'metro' })); update(); });
-    $('add-local').addEventListener('click', function () { addRow($('local'), Object.assign({}, localOpts, { mode: 'walk' })); update(); });
     $('calc').addEventListener('input', update);
     $('print').addEventListener('click', function () { window.print(); });
     $('year').textContent = new Date().getFullYear();
